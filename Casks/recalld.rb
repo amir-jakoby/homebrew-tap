@@ -2,8 +2,7 @@ cask "recalld" do
   version "0.1.0"
   sha256 "cdffa352990e0ced4358f68e3aade2335bd9b67c1d302e32a4377d628a9c0900"
 
-  url "https://github.com/amir-jakoby/recalld/releases/download/v#{version}/Recalld-#{version}-arm64.dmg",
-      verified: "github.com/amir-jakoby/recalld/"
+  url "https://github.com/amir-jakoby/recalld/releases/download/v#{version}/Recalld-#{version}-arm64.dmg"
   name "Recalld"
   desc "Local-first macOS visual & audio memory engine with EN/HE OCR and MCP server"
   homepage "https://github.com/amir-jakoby/recalld"
@@ -14,7 +13,7 @@ cask "recalld" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: ">= :golden_gate"
+  depends_on macos: :golden_gate
 
   app "Recalld.app"
   binary "#{appdir}/Recalld.app/Contents/Helpers/recalld"

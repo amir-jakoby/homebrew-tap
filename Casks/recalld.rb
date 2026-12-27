@@ -1,6 +1,6 @@
 cask "recalld" do
-  version "0.1.3"
-  sha256 "bae5865610ae91049066fe1f14c64a652f0d2f74600e40894969a86d6da530dd"
+  version "0.1.4"
+  sha256 "88fc75311a8da44918ceba1cce25c570efb5e3f1305ddf1a3659f871d57699ec"
 
   url "https://github.com/amir-jakoby/recalld/releases/download/v#{version}/Recalld-#{version}-arm64.dmg"
   name "Recalld"

@@ -1,10 +1,12 @@
+# frozen_string_literal: true
+
 cask "recalld" do
-  version "0.1.8"
-  sha256 "c86a9971bc139164662de86c9fee4b3ea0b65cef40fb7782dfafa7b97a51895c"
+  version "0.1.9"
+  sha256 "f478a4363ed3913662e2f3d3018b74c90cb9bac1b3668a865a7bd4d8af62c2ea"
 
   url "https://github.com/amir-jakoby/recalld/releases/download/v#{version}/Recalld-#{version}-arm64.dmg"
   name "Recalld"
-  desc "Local-first macOS visual & audio memory engine with EN/HE OCR and MCP server"
+  desc "Searchable screen and meeting history with English and Hebrew OCR and MCP"
   homepage "https://github.com/amir-jakoby/recalld"
 
   livecheck do
@@ -27,7 +29,10 @@ cask "recalld" do
   caveats <<~EOS
     Recalld installs both:
       - /Applications/Recalld.app (menu bar app + ⌥⇧Space HUD)
-      - `recalld` CLI & 13-tool read-only stdio MCP server on your PATH
+      - `recalld` CLI & 14-tool read-only stdio MCP server on your PATH
+
+    Optional meeting follow-ups are off by default. For setup and privacy details, see
+    https://github.com/amir-jakoby/recalld/blob/v#{version}/docs/MEETING_AUTOMATIONS.md
 
     After launching Recalld.app, grant Screen Recording and Accessibility
     permissions in System Settings and click "Start Capture" in the menu bar.

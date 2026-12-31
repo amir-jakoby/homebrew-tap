@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "recalld" do
-  version "0.1.12"
-  sha256 "c6050fd829d9c418c5192b74da2aa9017d50eaa89cc48efab85533a17ab8a270"
+  version "0.1.13"
+  sha256 "91728d56a7de3d039f1f7911f7ad9e89898a4a790eb8b728b7a0598167877e81"
 
   url "https://github.com/amir-jakoby/recalld/releases/download/v#{version}/Recalld-#{version}-arm64.dmg"
   name "Recalld"
